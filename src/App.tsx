@@ -9,6 +9,7 @@ import { supabase } from './lib/supabase';
 import type { ProjectData } from './types';
 import { generateTemplate } from './utils/templateGenerator';
 import { LogOut } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 type View = 'landing' | 'builder';
 
@@ -177,6 +178,7 @@ function App() {
           onClose={() => setPreviewData(null)}
         />
       )}
+      <SpeedInsights />
     </div>
   );
 }
