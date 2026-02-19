@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { useAuth } from './contexts/AuthContext';
 import Auth from './components/Auth';
 import Hero from './components/Hero';
@@ -177,6 +178,7 @@ function App() {
           onClose={() => setPreviewData(null)}
         />
       )}
+      <SpeedInsights />
     </div>
   );
 }
